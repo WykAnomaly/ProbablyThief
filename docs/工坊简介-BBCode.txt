@@ -11,6 +11,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3854719666[/quote]
 
 [quote]本模组需要访问文件权限，用于读取外置战利品表与本地美术资源。[/quote]
 
+目前模组的数值平衡还在摸索阶段，如在游玩中有任何意见，均欢迎在评论区留言，作者会查看。
+
 [h1]主要特点[/h1]
 
 [h2]零元购商场[/h2]
