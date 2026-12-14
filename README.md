@@ -46,6 +46,10 @@ deep_space_friend_book
 - `Data/Events.json`：事件定义与选项。
 - `Localization/Loot.json` / `Localization/UI.json`：物品、地点与界面文本。
 
+## 快捷键
+
+- `F10`：打开 ProbablyThief 的设置/调试菜单；输入框处于输入状态时不会触发。
+
 ## 安装
 
 1. 安装并启用《深空友人帐》（`deep_space_friend_book`）及 PhoneDTMF。

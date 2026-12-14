@@ -15,6 +15,7 @@ public class ModEntry : IMod
 			Loc.Load();
 			LootCatalog.Load();
 			TestConfig.Register();
+			SettingsHotkey.Create();
 			AfterhourLocation.Register(new ZeroDollarMallLocation());
 			CompanionState.Install();
 			BuffPanel.Install();
