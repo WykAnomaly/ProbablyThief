@@ -1,0 +1,613 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "id": "medical",
+      "nameKey": "probably_thief.table.medical.name",
+      "items": [
+        {
+          "id": "black_injector",
+          "weight": 1.0
+        },
+        {
+          "id": "blue_blood_bag",
+          "weight": 1.0
+        },
+        {
+          "id": "large_purple_injector",
+          "weight": 1.0
+        },
+        {
+          "id": "pink_injector",
+          "weight": 2.0
+        },
+        {
+          "id": "pure_white_injector",
+          "weight": 2.0
+        },
+        {
+          "id": "fanta_pill",
+          "weight": 2.0
+        },
+        {
+          "id": "phagimycin_pill",
+          "weight": 5.0
+        },
+        {
+          "id": "smelling_salt",
+          "weight": 5.0
+        },
+        {
+          "id": "bandage_item",
+          "weight": 10.0
+        },
+        {
+          "id": "hemostatic_bandage_item",
+          "weight": 10.0
+        },
+        {
+          "id": "topical_bandage_item",
+          "weight": 8.0
+        },
+        {
+          "id": "blood_bag",
+          "weight": 5.0
+        },
+        {
+          "id": "birth_control_pill",
+          "weight": 10.0
+        },
+        {
+          "id": "salve",
+          "weight": 5.0
+        },
+        {
+          "id": "rubbing_alcohol",
+          "weight": 5.0
+        },
+        {
+          "id": "surgery_tool",
+          "weight": 2.0
+        },
+        {
+          "id": "common_medical",
+          "weight": 5.0
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "nameKey": "probably_thief.table.food.name",
+      "items": [
+        {
+          "id": "processed_milk",
+          "weight": 3.0
+        },
+        {
+          "id": "processed_juice",
+          "weight": 3.0
+        },
+        {
+          "id": "processed_meat",
+          "weight": 3.0
+        },
+        {
+          "id": "red_beer",
+          "weight": 3.0
+        },
+        {
+          "id": "soda_red",
+          "weight": 5.0
+        },
+        {
+          "id": "energy_drink",
+          "weight": 5.0
+        },
+        {
+          "id": "galaxy_blend",
+          "weight": 4.0
+        },
+        {
+          "id": "cat_bar",
+          "weight": 4.0
+        },
+        {
+          "id": "li_eat_snackbar",
+          "weight": 4.0
+        },
+        {
+          "id": "small_raw_meat",
+          "weight": 2.0
+        },
+        {
+          "id": "raw_meat",
+          "weight": 1.0
+        },
+        {
+          "id": "cup_noodle",
+          "weight": 3.0
+        },
+        {
+          "id": "processed_cheese",
+          "weight": 4.0
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "nameKey": "probably_thief.table.material.name",
+      "items": [
+        {
+          "id": "metal_ingot",
+          "weight": 2.0
+        },
+        {
+          "id": "scrap_metal",
+          "weight": 10.0
+        },
+        {
+          "id": "common_ore",
+          "weight": 8.0
+        },
+        {
+          "id": "common_electronic",
+          "weight": 5.0
+        },
+        {
+          "id": "flux_agent",
+          "weight": 10.0
+        },
+        {
+          "id": "advanced_flux_agent",
+          "weight": 1.0
+        },
+        {
+          "id": "gun_part",
+          "weight": 5.0
+        },
+        {
+          "id": "kotton_fabric",
+          "weight": 4.0
+        },
+        {
+          "id": "wire",
+          "weight": 10.0
+        },
+        {
+          "id": "nuts_metal",
+          "weight": 10.0
+        },
+        {
+          "id": "nudka",
+          "weight": 2.0
+        }
+      ]
+    },
+    {
+      "id": "luxury",
+      "nameKey": "probably_thief.table.luxury.name",
+      "items": [
+        {
+          "id": "energy_credit_breeder",
+          "weight": 2.0
+        },
+        {
+          "id": "water_filter_adv",
+          "weight": 4.0
+        },
+        {
+          "id": "portable_water_purifier",
+          "weight": 4.0
+        },
+        {
+          "id": "self_refilling_neuroactive_perfume",
+          "weight": 2.0
+        },
+        {
+          "id": "pheromone_perfume",
+          "weight": 6.0
+        },
+        {
+          "id": "zerochew",
+          "weight": 20.0
+        },
+        {
+          "id": "energy_credit_ext",
+          "weight": 10.0
+        },
+        {
+          "id": "skincare_cream",
+          "weight": 8.0
+        },
+        {
+          "id": "neuroactive_perfume",
+          "weight": 8.0
+        },
+        {
+          "id": "bottled_water_premium",
+          "weight": 8.0
+        },
+        {
+          "id": "cassette1",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette2",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette3",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette4",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette5",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette6",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette7",
+          "weight": 2.0
+        },
+        {
+          "id": "cassette1l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette2l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette3l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette4l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette5l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette6l",
+          "weight": 3.0
+        },
+        {
+          "id": "cassette7l",
+          "weight": 3.0
+        },
+        {
+          "id": "caviar",
+          "weight": 8.0
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "nameKey": "probably_thief.table.tool.name",
+      "items": [
+        {
+          "id": "toolbox",
+          "weight": 2.0
+        },
+        {
+          "id": "screwdriver",
+          "weight": 10.0
+        },
+        {
+          "id": "wire_cutter",
+          "weight": 10.0
+        },
+        {
+          "id": "welder",
+          "weight": 10.0
+        },
+        {
+          "id": "turbo_booster",
+          "weight": 10.0
+        },
+        {
+          "id": "turbo_booster_adv",
+          "weight": 2.0
+        },
+        {
+          "id": "module_extractor",
+          "weight": 5.0
+        },
+        {
+          "id": "module_extractor_advanced",
+          "weight": 2.0
+        },
+        {
+          "id": "module_bay_expansion_kit",
+          "weight": 2.0
+        },
+        {
+          "id": "flashlight",
+          "weight": 5.0
+        },
+        {
+          "id": "kitchen_knife",
+          "weight": 8.0
+        },
+        {
+          "id": "box_cutter",
+          "weight": 10.0
+        },
+        {
+          "id": "kitchen_cleaver",
+          "weight": 5.0
+        },
+        {
+          "id": "pipe_weapon",
+          "weight": 10.0
+        },
+        {
+          "id": "crowbar",
+          "weight": 8.0
+        },
+        {
+          "id": "hatchet",
+          "weight": 6.0
+        }
+      ]
+    },
+    {
+      "id": "weapon",
+      "nameKey": "probably_thief.table.weapon.name",
+      "items": [
+        {
+          "id": "printed_gun",
+          "weight": 10.0
+        },
+        {
+          "id": "handmade_pistol",
+          "weight": 8.0
+        },
+        {
+          "id": "heavy_handmade_pistol",
+          "weight": 6.0
+        },
+        {
+          "id": "glock_receiver",
+          "weight": 5.0
+        },
+        {
+          "id": "smg",
+          "weight": 3.0
+        },
+        {
+          "id": "shotgun",
+          "weight": 3.0
+        },
+        {
+          "id": "stun_gun",
+          "weight": 10.0
+        },
+        {
+          "id": "smoke_grenade",
+          "weight": 3.0
+        },
+        {
+          "id": "flashbang_grenade",
+          "weight": 3.0
+        },
+        {
+          "id": "combat_knife",
+          "weight": 10.0
+        },
+        {
+          "id": "stun_baton",
+          "weight": 8.0
+        }
+      ]
+    },
+    {
+      "id": "keycard",
+      "nameKey": "probably_thief.table.keycard.name",
+      "items": [
+        {
+          "id": "cmd_keycard",
+          "weight": 1.0
+        },
+        {
+          "id": "sec_keycard",
+          "weight": 2.0
+        },
+        {
+          "id": "med_keycard",
+          "weight": 2.0
+        },
+        {
+          "id": "eng_keycard",
+          "weight": 2.0
+        },
+        {
+          "id": "ser_keycard",
+          "weight": 2.0
+        }
+      ]
+    },
+    {
+      "id": "medical_crate",
+      "nameKey": "probably_thief.table.medical_crate.name",
+      "items": [
+        {
+          "id": "med_box",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "engineering_crate",
+      "nameKey": "probably_thief.table.engineering_crate.name",
+      "items": [
+        {
+          "id": "eng_box",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "security_crate",
+      "nameKey": "probably_thief.table.security_crate.name",
+      "items": [
+        {
+          "id": "sec_box",
+          "weight": 1.0
+        },
+        {
+          "id": "evidence_box",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "logistics_crate",
+      "nameKey": "probably_thief.table.logistics_crate.name",
+      "items": [
+        {
+          "id": "service_box",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "household",
+      "nameKey": "probably_thief.table.household.name",
+      "items": [
+        {
+          "id": "zerochew",
+          "weight": 10.0
+        },
+        {
+          "id": "scratcher_stack",
+          "weight": 5.0
+        },
+        {
+          "id": "scratcher",
+          "weight": 10.0
+        },
+        {
+          "id": "box_tampon",
+          "weight": 5.0
+        },
+        {
+          "id": "pack_condom",
+          "weight": 10.0
+        },
+        {
+          "id": "shampoo",
+          "weight": 10.0
+        },
+        {
+          "id": "toothpaste",
+          "weight": 10.0
+        },
+        {
+          "id": "toilet_paper",
+          "weight": 10.0
+        },
+        {
+          "id": "water_test_container",
+          "weight": 5.0
+        },
+        {
+          "id": "aquascan",
+          "weight": 2.0
+        },
+        {
+          "id": "water_tablet_container",
+          "weight": 4.0
+        },
+        {
+          "id": "common_chemical",
+          "weight": 4.0
+        },
+        {
+          "id": "caffeine_pill",
+          "weight": 9.0
+        },
+        {
+          "id": "kitchen_knife",
+          "weight": 6.0
+        },
+        {
+          "id": "water_filter",
+          "weight": 5.0
+        },
+        {
+          "id": "water_tank",
+          "weight": 2.0
+        }
+      ]
+    },
+    {
+      "id": "ammo",
+      "nameKey": "probably_thief.table.ammo.name",
+      "items": [
+        {
+          "id": "small_pistol_ammo",
+          "weight": 2.0
+        },
+        {
+          "id": "small_pistol_ammo_p",
+          "weight": 1.0
+        },
+        {
+          "id": "small_pistol_ammo_nl",
+          "weight": 3.0
+        },
+        {
+          "id": "heavy_pistol_ammo",
+          "weight": 2.0
+        },
+        {
+          "id": "heavy_pistol_ammo_p",
+          "weight": 1.0
+        },
+        {
+          "id": "heavy_pistol_ammo_nl",
+          "weight": 3.0
+        }
+      ]
+    },
+    {
+      "id": "machine",
+      "nameKey": "probably_thief.table.machine.name",
+      "items": [
+        {
+          "id": "fridge",
+          "weight": 1.0
+        },
+        {
+          "id": "desequencer",
+          "weight": 1.0
+        },
+        {
+          "id": "security_alarm",
+          "weight": 1.0
+        },
+        {
+          "id": "powerblock",
+          "weight": 2.0
+        },
+        {
+          "id": "recharger",
+          "weight": 1.0
+        },
+        {
+          "id": "furnace",
+          "weight": 1.0
+        }
+      ]
+    }
+  ]
+}

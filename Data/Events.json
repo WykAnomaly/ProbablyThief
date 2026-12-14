@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "reckless",
+      "nameKey": "probably_thief.event.reckless.name",
+      "descriptionKey": "probably_thief.event.reckless.desc",
+      "choices": [
+        {
+          "id": "yes",
+          "labelKey": "probably_thief.event.reckless.choice.yes"
+        },
+        {
+          "id": "no",
+          "labelKey": "probably_thief.event.reckless.choice.no"
+        }
+      ]
+    },
+    {
+      "id": "take_or_leave",
+      "nameKey": "probably_thief.event.take_or_leave.name",
+      "descriptionKey": "probably_thief.event.take_or_leave.desc",
+      "choices": [
+        {
+          "id": "try",
+          "labelKey": "probably_thief.event.take_or_leave.choice.try"
+        },
+        {
+          "id": "leave",
+          "labelKey": "probably_thief.event.take_or_leave.choice.leave"
+        }
+      ]
+    },
+    {
+      "id": "windfall",
+      "nameKey": "probably_thief.event.windfall.name",
+      "descriptionKey": "probably_thief.event.windfall.desc",
+      "choices": [
+        {
+          "id": "ignore",
+          "labelKey": "probably_thief.event.windfall.choice.ignore"
+        },
+        {
+          "id": "take_all",
+          "labelKey": "probably_thief.event.windfall.choice.take_all"
+        }
+      ]
+    },
+    {
+      "id": "lazy_guard",
+      "nameKey": "probably_thief.event.lazy_guard.name",
+      "descriptionKey": "probably_thief.event.lazy_guard.desc",
+      "choices": [
+        {
+          "id": "pay_half",
+          "labelKey": "probably_thief.event.lazy_guard.choice.pay_half"
+        },
+        {
+          "id": "pay_reset",
+          "labelKey": "probably_thief.event.lazy_guard.choice.pay_reset"
+        },
+        {
+          "id": "refuse",
+          "labelKey": "probably_thief.event.lazy_guard.choice.refuse"
+        }
+      ]
+    },
+    {
+      "id": "disguise",
+      "nameKey": "probably_thief.event.disguise.name",
+      "descriptionKey": "probably_thief.event.disguise.desc",
+      "choices": []
+    },
+    {
+      "id": "lie_low",
+      "nameKey": "probably_thief.event.lie_low.name",
+      "descriptionKey": "probably_thief.event.lie_low.desc",
+      "choices": []
+    },
+    {
+      "id": "toll",
+      "nameKey": "probably_thief.event.toll.name",
+      "descriptionKey": "probably_thief.event.toll.desc",
+      "choices": [
+        {
+          "id": "pay",
+          "labelKey": "probably_thief.event.toll.choice.pay"
+        },
+        {
+          "id": "refuse",
+          "labelKey": "probably_thief.event.toll.choice.refuse"
+        }
+      ]
+    },
+    {
+      "id": "test_empty",
+      "nameKey": "probably_thief.event.test_empty.name"
+    }
+  ]
+}

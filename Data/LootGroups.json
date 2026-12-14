@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "upper_residence",
+      "tables": [
+        {
+          "id": "food",
+          "weight": 7.0
+        },
+        {
+          "id": "household",
+          "weight": 7.0
+        },
+        {
+          "id": "luxury",
+          "weight": 2.0
+        },
+        {
+          "id": "machine",
+          "weight": 2.0
+        },
+        {
+          "id": "keycard",
+          "weight": 3.0
+        },
+        {
+          "id": "medical",
+          "weight": 1.0
+        },
+        {
+          "id": "ammo",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "upper_hospital",
+      "tables": [
+        {
+          "id": "medical",
+          "weight": 10.0
+        },
+        {
+          "id": "food",
+          "weight": 3.0
+        },
+        {
+          "id": "medical_crate",
+          "weight": 2.0
+        },
+        {
+          "id": "keycard",
+          "weight": 1.0
+        },
+        {
+          "id": "machine",
+          "weight": 1.0
+        },
+        {
+          "id": "luxury",
+          "weight": 2.0
+        }
+      ]
+    },
+    {
+      "id": "commissary_warehouse",
+      "tables": [
+        {
+          "id": "food",
+          "weight": 10.0
+        },
+        {
+          "id": "household",
+          "weight": 10.0
+        },
+        {
+          "id": "logistics_crate",
+          "weight": 5.0
+        },
+        {
+          "id": "tool",
+          "weight": 3.0
+        },
+        {
+          "id": "keycard",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "engineering_department",
+      "tables": [
+        {
+          "id": "material",
+          "weight": 10.0
+        },
+        {
+          "id": "tool",
+          "weight": 10.0
+        },
+        {
+          "id": "food",
+          "weight": 3.0
+        },
+        {
+          "id": "engineering_crate",
+          "weight": 2.0
+        },
+        {
+          "id": "household",
+          "weight": 2.0
+        },
+        {
+          "id": "machine",
+          "weight": 2.0
+        },
+        {
+          "id": "keycard",
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "id": "security_warehouse",
+      "tables": [
+        {
+          "id": "medical",
+          "weight": 5.0
+        },
+        {
+          "id": "weapon",
+          "weight": 7.0
+        },
+        {
+          "id": "ammo",
+          "weight": 10.0
+        },
+        {
+          "id": "security_crate",
+          "weight": 3.0
+        },
+        {
+          "id": "food",
+          "weight": 2.0
+        },
+        {
+          "id": "household",
+          "weight": 1.0
+        },
+        {
+          "id": "keycard",
+          "weight": 7.0
+        }
+      ]
+    }
+  ]
+}

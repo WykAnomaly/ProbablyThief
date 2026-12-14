@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>ProbablyThief</AssemblyName>
+    <RootNamespace>ProbablyThief</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Nullable>disable</Nullable>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">D:\Steam\steamapps\common\Probably Stolen\Probably Stolen_Data\Managed</ManagedDir>
+    <MainModDir Condition="'$(MainModDir)' == ''">D:\Steam\steamapps\common\Probably Stolen\Mods\DeepSpaceFriendBook</MainModDir>
+    <NoWarn>$(NoWarn);CS0618;CS0649;CS0169;CS0414</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <GameAssemblies Include="$(ManagedDir)\*.dll"
+                    Exclude="$(ManagedDir)\System*.dll;$(ManagedDir)\mscorlib.dll;$(ManagedDir)\netstandard.dll;$(ManagedDir)\Mono*.dll;$(ManagedDir)\Microsoft*.dll" />
+    <Reference Include="@(GameAssemblies)">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="DeepSpaceFriendBook">
+      <HintPath>$(MainModDir)\DeepSpaceFriendBook.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Localization\UI.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Data\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

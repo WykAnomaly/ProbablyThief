@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>probably_thief</ID>
+  <Name>深空当铺：可能是偷盗</Name>
+  <Author>Anomaly</Author>
+  <ModVersion>0.7.3</ModVersion>
+  <Description>深空友人帐的夜间外出扩展：拾荒特质与随行增益。</Description>
+  <GameVersions>
+    <Version>1.0.1.5</Version>
+  </GameVersions>
+  <Prerequisites>
+    <Mod>deep_space_friend_book</Mod>
+  </Prerequisites>
+  <Assemblies>
+    <Assembly>ProbablyThief.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>files</Capability>
+  </Capabilities>
+</Manifest>

@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "probably_thief.junk_cash",
+      "zh": "破烂换钱：{0} 件物品兑换为 {1} 信用点。",
+      "en": "Junk for cash: {0} item(s) converted for {1} credits."
+    },
+    {
+      "id": "probably_thief.location.mall.name",
+      "zh": "零元购商场",
+      "en": "Zero Dollar Mall"
+    },
+    {
+      "id": "probably_thief.location.mall.desc",
+      "zh": "跟着黑市熟人进去，能拿多少看你的手和运气。",
+      "en": "Slip in with a black-market contact. What you get depends on your hands and your luck."
+    },
+    {
+      "id": "probably_thief.ui.select_target",
+      "zh": "选择目标地点",
+      "en": "Choose a target"
+    },
+    {
+      "id": "probably_thief.ui.leave",
+      "zh": "离开",
+      "en": "Leave"
+    },
+    {
+      "id": "probably_thief.ui.start",
+      "zh": "开始行动",
+      "en": "Start"
+    },
+    {
+      "id": "probably_thief.ui.back",
+      "zh": "返回",
+      "en": "Back"
+    },
+    {
+      "id": "probably_thief.ui.alert",
+      "zh": "警戒值：{0}/100",
+      "en": "Alert: {0}/100"
+    },
+    {
+      "id": "probably_thief.ui.action",
+      "zh": "行动",
+      "en": "Act"
+    },
+    {
+      "id": "probably_thief.ui.result_none",
+      "zh": "一无所获。",
+      "en": "Nothing."
+    },
+    {
+      "id": "probably_thief.ui.result_loot",
+      "zh": "获得：{0}",
+      "en": "Obtained: {0}"
+    },
+    {
+      "id": "probably_thief.ui.result_event",
+      "zh": "特殊事件：{0}",
+      "en": "Special event: {0}"
+    },
+    {
+      "id": "probably_thief.ui.event_empty",
+      "zh": "特殊事件",
+      "en": "Special event"
+    },
+    {
+      "id": "probably_thief.ui.caught",
+      "zh": "被发现！本次收获被没收，罚款 {0}，声望 -{1}。",
+      "en": "Caught! This haul was confiscated, fine {0}, reputation -{1}."
+    },
+    {
+      "id": "settings.section.probably_thief_test",
+      "zh": "可能是偷盗测试",
+      "en": "Probably Thief Testing"
+    },
+    {
+      "id": "settings.probably_thief.test_mode.label",
+      "zh": "测试模式",
+      "en": "Test Mode"
+    },
+    {
+      "id": "settings.probably_thief.test_mode.desc",
+      "zh": "无视黑市熟客好感，直接解锁零元购商场。",
+      "en": "Unlock the Zero Dollar Mall regardless of black-market regular favor."
+    },
+    {
+      "id": "probably_thief.ui.buffs_title",
+      "zh": "当前增益",
+      "en": "Current Buffs"
+    },
+    {
+      "id": "probably_thief.ui.buff_title",
+      "zh": "{0} Lv{1}",
+      "en": "{0} Lv{1}"
+    },
+    {
+      "id": "probably_thief.ui.buff_source",
+      "zh": "来源：{0}",
+      "en": "Source: {0}"
+    },
+    {
+      "id": "probably_thief.ui.buff_detail",
+      "zh": "详情",
+      "en": "Details"
+    },
+    {
+      "id": "probably_thief.ui.close",
+      "zh": "关闭",
+      "en": "Close"
+    },
+    {
+      "id": "settings.probably_thief.loot_weight.label",
+      "zh": "测试：有所收获权重 +100",
+      "en": "Test: Loot Weight +100"
+    },
+    {
+      "id": "settings.probably_thief.loot_weight.desc",
+      "zh": "把“有所收获”的结果权重提高 100，便于测试战利品。",
+      "en": "Add 100 to the loot outcome weight to make loot easier to test."
+    },
+    {
+      "id": "probably_thief.ui.loot_chance",
+      "zh": "有所收获概率：{0}%",
+      "en": "Loot chance: {0}%"
+    },
+    {
+      "id": "probably_thief.ui.event_chance",
+      "zh": "触发事件概率：{0}%",
+      "en": "Event chance: {0}%"
+    },
+    {
+      "id": "probably_thief.ui.retreat",
+      "zh": "撤退",
+      "en": "Retreat"
+    },
+    {
+      "id": "probably_thief.ui.alert_next",
+      "zh": "下次行动预计增加警戒值：{0}",
+      "en": "Estimated alert gain next action: {0}"
+    },
+    {
+      "id": "probably_thief.ui.party_header",
+      "zh": "随行熟客",
+      "en": "Companions"
+    },
+    {
+      "id": "probably_thief.ui.party_no_buffs",
+      "zh": "本次没有可生效增益",
+      "en": "No applicable buffs this time"
+    },
+    {
+      "id": "probably_thief.event.continue",
+      "zh": "继续",
+      "en": "Continue"
+    },
+    {
+      "id": "probably_thief.event.result.no_effect",
+      "zh": "无影响。",
+      "en": "No effect."
+    },
+    {
+      "id": "probably_thief.event.reckless.name",
+      "zh": "铤而走险",
+      "en": "Reckless"
+    },
+    {
+      "id": "probably_thief.event.reckless.desc",
+      "zh": "要不要试着玩点更刺激的？",
+      "en": "Want to try something more exciting?"
+    },
+    {
+      "id": "probably_thief.event.reckless.choice.yes",
+      "zh": "是",
+      "en": "Yes"
+    },
+    {
+      "id": "probably_thief.event.reckless.choice.no",
+      "zh": "否",
+      "en": "No"
+    },
+    {
+      "id": "probably_thief.event.reckless.yes_result",
+      "zh": "你决定铤而走险。有所收获权重 +1；之后每次行动警戒增加 20%（与特质增益加算）。",
+      "en": "You decide to take the risk. Loot weight +1; alert gain per action +20% (additive with trait bonuses) for the rest of this outing."
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.name",
+      "zh": "拿或放",
+      "en": "Take It or Leave It"
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.desc",
+      "zh": "你发现了{0}，但似乎无法安全地拿到它。",
+      "en": "You find {0}, but it doesn't look safe to grab."
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.choice.try",
+      "zh": "冒险试一次",
+      "en": "Try it"
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.choice.leave",
+      "zh": "放着不管",
+      "en": "Leave it"
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.retry",
+      "zh": "再试一次",
+      "en": "Try again"
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.chance",
+      "zh": "再次尝试时，警戒 +20 的概率为 {0}%。",
+      "en": "If you try again, the chance of +20 alert is {0}%."
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.success",
+      "zh": "你拿到了{0}。",
+      "en": "You got {0}."
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.alert",
+      "zh": "你惊动了看守，警戒 +20。",
+      "en": "You alert the guard. Alert +20."
+    },
+    {
+      "id": "probably_thief.event.take_or_leave.nothing",
+      "zh": "这次没拿到。下次警戒 +20 的概率提升到 {0}%。",
+      "en": "You fail to grab it. The chance of +20 alert rises to {0}%."
+    },
+    {
+      "id": "probably_thief.event.windfall.name",
+      "zh": "天降之物",
+      "en": "Windfall"
+    },
+    {
+      "id": "probably_thief.event.windfall.desc",
+      "zh": "你偶然间找到了前人的藏宝地，上面写着“恭喜你找到了星海贼王的宝藏，你可以随便选一个拿走，不许贪心”。里面有三件战利品：{0}、{1}、{2}。",
+      "en": "You stumble upon an old stash. Written on it: “Congratulations, you found the Pirate King's treasure. You may take one, and don't be greedy.” Inside are three pieces of loot: {0}, {1}, {2}."
+    },
+    {
+      "id": "probably_thief.event.windfall.choice.ignore",
+      "zh": "无视",
+      "en": "Ignore it"
+    },
+    {
+      "id": "probably_thief.event.windfall.choice.take_all",
+      "zh": "我全都要！",
+      "en": "Take everything!"
+    },
+    {
+      "id": "probably_thief.event.windfall.take",
+      "zh": "拿走：{0}",
+      "en": "Take: {0}"
+    },
+    {
+      "id": "probably_thief.event.windfall.take_result",
+      "zh": "你拿走了{0}。",
+      "en": "You take {0}."
+    },
+    {
+      "id": "probably_thief.event.windfall.take_all_result",
+      "zh": "你拿走了全部物品，罪证增加{0}，黑市声望 -{1}。",
+      "en": "You take everything. Evidence increases by {0}, black market reputation -{1}."
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.name",
+      "zh": "怠惰的看守",
+      "en": "Lazy Guard"
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.desc",
+      "zh": "你撞见了一个偷懒的看守。他提出，只要给他50信用点，就能让你在这片区域畅通无阻。",
+      "en": "You find a lazy guard. He offers to let you move freely for 50 credits."
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.choice.pay_half",
+      "zh": "成交，让当前警戒值减半",
+      "en": "Pay: halve current alert"
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.choice.pay_reset",
+      "zh": "成交，重置警戒增长",
+      "en": "Pay: reset alert growth"
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.choice.refuse",
+      "zh": "拒绝",
+      "en": "Refuse"
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.pay_half_result",
+      "zh": "你付了50信用点，当前警戒值减半。",
+      "en": "You pay 50 credits. Current alert is halved."
+    },
+    {
+      "id": "probably_thief.event.lazy_guard.pay_reset_result",
+      "zh": "你付了50信用点，警戒增长重置。",
+      "en": "You pay 50 credits. Alert growth is reset."
+    },
+    {
+      "id": "probably_thief.event.disguise.name",
+      "zh": "伪装",
+      "en": "Disguise"
+    },
+    {
+      "id": "probably_thief.event.disguise.desc",
+      "zh": "你找到了一套员工服，看守更难发现你了。",
+      "en": "You find a staff uniform. Guards will have a harder time spotting you."
+    },
+    {
+      "id": "probably_thief.event.disguise.result",
+      "zh": "你换上了员工服。本轮每次行动警戒增加量降低 {0}%。",
+      "en": "You put on the uniform. Alert gain per action is reduced by {0}% for this outing."
+    },
+    {
+      "id": "probably_thief.event.lie_low.name",
+      "zh": "暂避锋芒",
+      "en": "Lie Low"
+    },
+    {
+      "id": "probably_thief.event.lie_low.desc",
+      "zh": "你找到了一个藏匿点，并简单整顿了一下。",
+      "en": "You find a hiding spot and take a moment to recover."
+    },
+    {
+      "id": "probably_thief.event.lie_low.result",
+      "zh": "你暂时藏好，警戒值降低 {0}。",
+      "en": "You lie low. Alert decreases by {0}."
+    },
+    {
+      "id": "probably_thief.event.toll.name",
+      "zh": "过路费",
+      "en": "Toll"
+    },
+    {
+      "id": "probably_thief.event.toll.desc",
+      "zh": "你撞见了一个看守。他要求你交出50信用点，否则就揭发你。",
+      "en": "A guard demands 50 credits or he'll report you."
+    },
+    {
+      "id": "probably_thief.event.toll.choice.pay",
+      "zh": "交钱（50信用点）",
+      "en": "Pay 50 credits"
+    },
+    {
+      "id": "probably_thief.event.toll.choice.refuse",
+      "zh": "拒绝",
+      "en": "Refuse"
+    },
+    {
+      "id": "probably_thief.event.toll.pay_result",
+      "zh": "你交了50信用点，看守放你过去了。",
+      "en": "You pay 50 credits and the guard lets you pass."
+    },
+    {
+      "id": "probably_thief.event.toll.refuse_result",
+      "zh": "你拒绝了。看守发出警报，警戒 +{0}。",
+      "en": "You refuse. The guard raises the alarm. Alert +{0}."
+    },
+    {
+      "id": "settings.probably_thief.event_weight.label",
+      "zh": "测试：特殊事件权重 +100",
+      "en": "Test: Event Weight +100"
+    },
+    {
+      "id": "settings.probably_thief.event_weight.desc",
+      "zh": "把“特殊事件”的结果权重提高 100，便于测试事件。",
+      "en": "Add 100 to the special-event outcome weight to make events easier to test."
+    }
+  ]
+}

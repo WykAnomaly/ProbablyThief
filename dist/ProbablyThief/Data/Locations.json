@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "locations": [
+    {
+      "id": "upper_residence",
+      "region": "UPPER_LEVEL",
+      "lootGroupId": "upper_residence",
+      "nameKey": "probably_thief.location.upper_residence.name",
+      "descriptionKey": "probably_thief.location.upper_residence.desc",
+      "events": [
+        {
+          "id": "reckless",
+          "weight": 1
+        },
+        {
+          "id": "take_or_leave",
+          "weight": 1
+        },
+        {
+          "id": "windfall",
+          "weight": 1
+        },
+        {
+          "id": "lazy_guard",
+          "weight": 1
+        },
+        {
+          "id": "disguise",
+          "weight": 1
+        },
+        {
+          "id": "lie_low",
+          "weight": 1
+        },
+        {
+          "id": "toll",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "upper_hospital",
+      "region": "UPPER_LEVEL",
+      "lootGroupId": "upper_hospital",
+      "nameKey": "probably_thief.location.upper_hospital.name",
+      "descriptionKey": "probably_thief.location.upper_hospital.desc",
+      "events": [
+        {
+          "id": "reckless",
+          "weight": 1
+        },
+        {
+          "id": "take_or_leave",
+          "weight": 1
+        },
+        {
+          "id": "windfall",
+          "weight": 1
+        },
+        {
+          "id": "lazy_guard",
+          "weight": 1
+        },
+        {
+          "id": "disguise",
+          "weight": 1
+        },
+        {
+          "id": "lie_low",
+          "weight": 1
+        },
+        {
+          "id": "toll",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "commissary_warehouse",
+      "region": "LOWER_LEVEL",
+      "lootGroupId": "commissary_warehouse",
+      "nameKey": "probably_thief.location.commissary_warehouse.name",
+      "descriptionKey": "probably_thief.location.commissary_warehouse.desc",
+      "events": [
+        {
+          "id": "reckless",
+          "weight": 1
+        },
+        {
+          "id": "take_or_leave",
+          "weight": 1
+        },
+        {
+          "id": "windfall",
+          "weight": 1
+        },
+        {
+          "id": "lazy_guard",
+          "weight": 1
+        },
+        {
+          "id": "disguise",
+          "weight": 1
+        },
+        {
+          "id": "lie_low",
+          "weight": 1
+        },
+        {
+          "id": "toll",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "engineering_department",
+      "region": "LOWER_LEVEL",
+      "lootGroupId": "engineering_department",
+      "nameKey": "probably_thief.location.engineering_department.name",
+      "descriptionKey": "probably_thief.location.engineering_department.desc",
+      "events": [
+        {
+          "id": "reckless",
+          "weight": 1
+        },
+        {
+          "id": "take_or_leave",
+          "weight": 1
+        },
+        {
+          "id": "windfall",
+          "weight": 1
+        },
+        {
+          "id": "lazy_guard",
+          "weight": 1
+        },
+        {
+          "id": "disguise",
+          "weight": 1
+        },
+        {
+          "id": "lie_low",
+          "weight": 1
+        },
+        {
+          "id": "toll",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "security_warehouse",
+      "region": "SECURITY",
+      "lootGroupId": "security_warehouse",
+      "nameKey": "probably_thief.location.security_warehouse.name",
+      "descriptionKey": "probably_thief.location.security_warehouse.desc",
+      "events": [
+        {
+          "id": "reckless",
+          "weight": 1
+        },
+        {
+          "id": "take_or_leave",
+          "weight": 1
+        },
+        {
+          "id": "windfall",
+          "weight": 1
+        },
+        {
+          "id": "lazy_guard",
+          "weight": 1
+        },
+        {
+          "id": "disguise",
+          "weight": 1
+        },
+        {
+          "id": "lie_low",
+          "weight": 1
+        },
+        {
+          "id": "toll",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

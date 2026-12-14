@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "probably_thief.table.medical.name",
+      "zh": "药品",
+      "en": "Medical"
+    },
+    {
+      "id": "probably_thief.table.food.name",
+      "zh": "食物",
+      "en": "Food"
+    },
+    {
+      "id": "probably_thief.table.material.name",
+      "zh": "材料",
+      "en": "Materials"
+    },
+    {
+      "id": "probably_thief.table.luxury.name",
+      "zh": "奢侈品",
+      "en": "Luxury Goods"
+    },
+    {
+      "id": "probably_thief.table.tool.name",
+      "zh": "工具",
+      "en": "Tools"
+    },
+    {
+      "id": "probably_thief.table.weapon.name",
+      "zh": "武器、军需品",
+      "en": "Weapons & Munitions"
+    },
+    {
+      "id": "probably_thief.table.keycard.name",
+      "zh": "钥匙卡",
+      "en": "Keycards"
+    },
+    {
+      "id": "probably_thief.table.medical_crate.name",
+      "zh": "医疗物资箱",
+      "en": "Medical Supply Crate"
+    },
+    {
+      "id": "probably_thief.table.engineering_crate.name",
+      "zh": "工程铸造厂物资箱",
+      "en": "Engineering Foundry Crate"
+    },
+    {
+      "id": "probably_thief.table.security_crate.name",
+      "zh": "治安部物资箱",
+      "en": "Security Supply Crate"
+    },
+    {
+      "id": "probably_thief.table.logistics_crate.name",
+      "zh": "后勤服务部物资箱",
+      "en": "Logistics Service Crate"
+    },
+    {
+      "id": "probably_thief.table.household.name",
+      "zh": "日用品",
+      "en": "Household Goods"
+    },
+    {
+      "id": "probably_thief.table.ammo.name",
+      "zh": "弹药",
+      "en": "Ammunition"
+    },
+    {
+      "id": "probably_thief.table.machine.name",
+      "zh": "机器",
+      "en": "Machines"
+    },
+    {
+      "id": "probably_thief.location.upper_residence.name",
+      "zh": "上层区住宅",
+      "en": "Upper Level Residence"
+    },
+    {
+      "id": "probably_thief.location.upper_residence.desc",
+      "zh": "上层区老爷们的住处。",
+      "en": "Homes of the Upper Level elites."
+    },
+    {
+      "id": "probably_thief.location.upper_hospital.name",
+      "zh": "上层区医院",
+      "en": "Upper Level Hospital"
+    },
+    {
+      "id": "probably_thief.location.upper_hospital.desc",
+      "zh": "上层区的总医院，下层区绝大多数这辈子都见不着里面的药品。",
+      "en": "The Upper Level's main hospital. Most Lower Level residents will never see the medicine inside."
+    },
+    {
+      "id": "probably_thief.location.commissary_warehouse.name",
+      "zh": "配给站仓库",
+      "en": "Commissary Warehouse"
+    },
+    {
+      "id": "probably_thief.location.commissary_warehouse.desc",
+      "zh": "经常从正门进，从后门进还是新鲜事。",
+      "en": "Usually entered through the front door; using the back door is a novelty."
+    },
+    {
+      "id": "probably_thief.location.engineering_department.name",
+      "zh": "工程部",
+      "en": "Engineering Department"
+    },
+    {
+      "id": "probably_thief.location.engineering_department.desc",
+      "zh": "那群戴安全帽的家伙的材料仓库。",
+      "en": "The material warehouse of those hard-hat folks."
+    },
+    {
+      "id": "probably_thief.location.security_warehouse.name",
+      "zh": "治安部仓库",
+      "en": "Security Warehouse"
+    },
+    {
+      "id": "probably_thief.location.security_warehouse.desc",
+      "zh": "虎口拔牙。",
+      "en": "Pulling teeth from a tiger's mouth."
+    },
+    {
+      "id": "probably_thief.event.test_empty.name",
+      "zh": "",
+      "en": ""
+    },
+    {
+      "id": "probably_thief.richness.abundant",
+      "zh": "丰富",
+      "en": "Abundant"
+    },
+    {
+      "id": "probably_thief.richness.plentiful",
+      "zh": "大量",
+      "en": "Plentiful"
+    },
+    {
+      "id": "probably_thief.richness.rare",
+      "zh": "罕见",
+      "en": "Rare"
+    },
+    {
+      "id": "probably_thief.richness.extremely_rare",
+      "zh": "极度罕见",
+      "en": "Extremely Rare"
+    },
+    {
+      "id": "probably_thief.loot.available",
+      "zh": "可能获取到的战利品：",
+      "en": "Possible loot:"
+    },
+    {
+      "id": "probably_thief.loot.entry",
+      "zh": "{0}（{1}）",
+      "en": "{0} ({1})"
+    }
+  ]
+}
