@@ -4,6 +4,7 @@ using System.Globalization;
 using System.Text;
 using DeepSpaceFriendBook;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace ProbablyThief;
 
@@ -141,6 +142,33 @@ internal static class BuffPanel
 		}
 		ConfirmationSkin.Apply(builder.Handle);
 		_window = builder.Show();
+		FitWindowHeight(_window);
+	}
+
+	private static void FitWindowHeight(CustomUIWindow window)
+	{
+		if (window == null || window.Rect == null || window.frame == null || window.frame.contentRoot == null)
+		{
+			return;
+		}
+		RectTransform contentRoot = window.frame.contentRoot;
+		float height = window.Rect.rect.height;
+		LayoutRebuilder.ForceRebuildLayoutImmediate(contentRoot);
+		float chrome = height - contentRoot.rect.height;
+		float target = Mathf.Ceil(LayoutUtility.GetPreferredHeight(contentRoot) + chrome);
+		if (target <= 0f || float.IsNaN(target) || float.IsInfinity(target) || Mathf.Abs(target - height) < 0.5f)
+		{
+			return;
+		}
+		float width = window.Rect.rect.width;
+		if (width <= 0f || float.IsNaN(width) || float.IsInfinity(width))
+		{
+			width = 520f;
+		}
+		window.SetSize(width, target);
+		Vector2 position = window.Rect.anchoredPosition;
+		position.y += (1f - window.Rect.pivot.y) * (height - target);
+		window.Rect.anchoredPosition = position;
 	}
 
 	private static string FormatDescription(string description, int level)
