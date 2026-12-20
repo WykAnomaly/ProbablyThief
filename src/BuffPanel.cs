@@ -147,15 +147,13 @@ internal static class BuffPanel
 
 	private static void FitWindowHeight(CustomUIWindow window)
 	{
-		if (window == null || window.Rect == null || window.frame == null || window.frame.contentRoot == null)
+		if (window == null || window.Rect == null)
 		{
 			return;
 		}
-		RectTransform contentRoot = window.frame.contentRoot;
 		float height = window.Rect.rect.height;
-		LayoutRebuilder.ForceRebuildLayoutImmediate(contentRoot);
-		float chrome = height - contentRoot.rect.height;
-		float target = Mathf.Ceil(LayoutUtility.GetPreferredHeight(contentRoot) + chrome);
+		LayoutRebuilder.ForceRebuildLayoutImmediate(window.Rect);
+		float target = Mathf.Ceil(LayoutUtility.GetPreferredHeight(window.Rect));
 		if (target <= 0f || float.IsNaN(target) || float.IsInfinity(target) || Mathf.Abs(target - height) < 0.5f)
 		{
 			return;
@@ -165,6 +163,7 @@ internal static class BuffPanel
 		{
 			width = 520f;
 		}
+		Debug.Log("[ProbablyThief] 增益窗口高度自适应：" + height + " -> " + target);
 		window.SetSize(width, target);
 		Vector2 position = window.Rect.anchoredPosition;
 		position.y += (1f - window.Rect.pivot.y) * (height - target);
