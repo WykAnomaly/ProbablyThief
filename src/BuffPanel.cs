@@ -116,7 +116,6 @@ internal static class BuffPanel
 		{
 			builder.Handle.frame.closeButton.gameObject.SetActive(false);
 		}
-		builder.AddHeader(Loc.Get("probably_thief.ui.buffs_title"));
 		builder.AddLabel(Loc.Get("probably_thief.ui.party_header"));
 		foreach (ProfileView profile in profiles)
 		{
