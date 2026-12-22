@@ -107,6 +107,36 @@
       "en": "Details"
     },
     {
+      "id": "probably_thief.ui.perfume_title",
+      "zh": "香水效果：{0}",
+      "en": "Perfume effect: {0}"
+    },
+    {
+      "id": "probably_thief.ui.perfume.neuroactive",
+      "zh": "神经活性香水",
+      "en": "Neuroactive Perfume"
+    },
+    {
+      "id": "probably_thief.ui.perfume.pheromone",
+      "zh": "费洛蒙香水",
+      "en": "Pheromone Perfume"
+    },
+    {
+      "id": "probably_thief.ui.perfume.neuroactive.desc",
+      "zh": "本次外出：夜间赴约好感 ×1.5；沙龙最终评分有 50% 概率 +1。",
+      "en": "This outing: night-outing favor ×1.5; 50% chance of +1 salon final score."
+    },
+    {
+      "id": "probably_thief.ui.perfume.pheromone.desc",
+      "zh": "本次外出：夜间赴约好感 ×2；沙龙最终评分 +1。",
+      "en": "This outing: night-outing favor ×2; salon final score +1."
+    },
+    {
+      "id": "probably_thief.ui.perfume_source_name",
+      "zh": "外出香水",
+      "en": "Outing perfume"
+    },
+    {
       "id": "probably_thief.ui.close",
       "zh": "关闭",
       "en": "Close"

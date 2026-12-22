@@ -17,12 +17,15 @@ internal static class BuffPanel
 	private sealed class BuffEntry
 	{
 		internal NightTraitView Trait;
+		internal int PerfumeInfluence;
 		internal string Source;
 	}
 
 	private static bool _installed;
 	private static CustomUIWindow _window;
 	private static CustomUIWindow _detail;
+	private static string _locationId;
+	private static List<ProfileView> _profiles;
 
 	internal static void Install()
 	{
@@ -32,6 +35,7 @@ internal static class BuffPanel
 		}
 		_installed = true;
 		DSFBApi.NightOutingArrivedAll += OnArrivedAll;
+		DSFBApi.OutingPerfumeChanged += OnPerfumeChanged;
 		ModHook.OnAfterhourLeaveEarly += OnLeft;
 	}
 
@@ -47,6 +51,30 @@ internal static class BuffPanel
 			_window.Close();
 		}
 		_window = null;
+		_locationId = null;
+		_profiles = null;
+	}
+
+	private static void OnPerfumeChanged()
+	{
+		try
+		{
+			if (_window == null || !_window.IsAlive || _profiles == null || string.IsNullOrEmpty(_locationId))
+			{
+				return;
+			}
+			if (_detail != null && _detail.IsAlive)
+			{
+				_detail.Close();
+			}
+			_detail = null;
+			List<BuffEntry> entries = Collect(_locationId, _profiles);
+			Show(_locationId, _profiles, entries);
+		}
+		catch (Exception ex)
+		{
+			Debug.LogWarning("[ProbablyThief] 刷新香水增益失败：" + ex.Message);
+		}
 	}
 
 	private static void OnArrivedAll(string locationId, List<ProfileView> profiles)
@@ -57,9 +85,11 @@ internal static class BuffPanel
 			{
 				return;
 			}
-			List<BuffEntry> entries = Collect(locationId, profiles);
-			Debug.Log("[ProbablyThief] 随行熟客：" + profiles.Count + " 人，当前增益：" + entries.Count + " 项");
-			Show(locationId, profiles, entries);
+			_locationId = locationId;
+			_profiles = new List<ProfileView>(profiles);
+			List<BuffEntry> entries = Collect(locationId, _profiles);
+			Debug.Log("[ProbablyThief] 随行熟客：" + _profiles.Count + " 人，当前增益：" + entries.Count + " 项");
+			Show(locationId, _profiles, entries);
 		}
 		catch (Exception ex)
 		{
@@ -70,6 +100,11 @@ internal static class BuffPanel
 	private static List<BuffEntry> Collect(string locationId, List<ProfileView> profiles)
 	{
 		List<BuffEntry> list = new List<BuffEntry>();
+		OutingPerfumeView perfume = DSFBApi.GetActiveOutingPerfume();
+		if (perfume != null && perfume.Influence != 0)
+		{
+			list.Add(new BuffEntry { PerfumeInfluence = perfume.Influence });
+		}
 		Dictionary<string, BuffEntry> byId = new Dictionary<string, BuffEntry>(StringComparer.Ordinal);
 		foreach (ProfileView profile in profiles)
 		{
@@ -130,14 +165,13 @@ internal static class BuffPanel
 		}
 		foreach (BuffEntry entry in entries)
 		{
-			string title = string.Format(Loc.Get("probably_thief.ui.buff_title"), entry.Trait.Name, entry.Trait.Level);
-			builder.AddLabel(title);
+			builder.AddLabel(EntryTitle(entry));
 			BuffEntry captured = entry;
 			builder.AddButton(Loc.Get("probably_thief.ui.buff_detail"), delegate
 			{
 				ShowDetail(captured);
 			});
-			builder.AddLabel(string.Format(Loc.Get("probably_thief.ui.buff_source"), entry.Source));
+			builder.AddLabel(string.Format(Loc.Get("probably_thief.ui.buff_source"), EntrySource(entry)));
 		}
 		ConfirmationSkin.Apply(builder.Handle);
 		_window = builder.Show();
@@ -394,22 +428,59 @@ internal static class BuffPanel
 		}
 	}
 
+	private static string EntryTitle(BuffEntry entry)
+	{
+		if (entry == null)
+		{
+			return "";
+		}
+		if (entry.PerfumeInfluence != 0)
+		{
+			return string.Format(Loc.Get("probably_thief.ui.perfume_title"), PerfumeName(entry.PerfumeInfluence));
+		}
+		return string.Format(Loc.Get("probably_thief.ui.buff_title"), entry.Trait.Name, entry.Trait.Level);
+	}
+
+	private static string EntrySource(BuffEntry entry)
+	{
+		if (entry == null)
+		{
+			return "";
+		}
+		if (entry.PerfumeInfluence != 0)
+		{
+			return Loc.Get("probably_thief.ui.perfume_source_name");
+		}
+		return entry.Source ?? "";
+	}
+
+	private static string PerfumeName(int influence)
+	{
+		return influence == 2 ? Loc.Get("probably_thief.ui.perfume.pheromone") : Loc.Get("probably_thief.ui.perfume.neuroactive");
+	}
+
+	private static string PerfumeDescription(int influence)
+	{
+		return influence == 2 ? Loc.Get("probably_thief.ui.perfume.pheromone.desc") : Loc.Get("probably_thief.ui.perfume.neuroactive.desc");
+	}
+
 	private static void ShowDetail(BuffEntry entry)
 	{
 		if (entry == null || CustomUIManager.Instance == null)
 		{
 			return;
 		}
-		string description = FormatDescription(entry.Trait.Description, entry.Trait.Level);
+		string title = EntryTitle(entry);
+		string description = entry.PerfumeInfluence != 0 ? PerfumeDescription(entry.PerfumeInfluence) : FormatDescription(entry.Trait.Description, entry.Trait.Level);
 		if (_detail != null && _detail.IsAlive)
 		{
 			_detail.Close();
 		}
-		CustomUIBuilder builder = CustomUIManager.Instance.CreateWindow("probably_thief_buff_detail", string.Format(Loc.Get("probably_thief.ui.buff_title"), entry.Trait.Name, entry.Trait.Level), "meta", null, CustomUIManager.Style.Game);
+		CustomUIBuilder builder = CustomUIManager.Instance.CreateWindow("probably_thief_buff_detail", title, "meta", null, CustomUIManager.Style.Game);
 		builder.SetCloseOnEscape(true);
-		builder.AddHeader(string.Format(Loc.Get("probably_thief.ui.buff_title"), entry.Trait.Name, entry.Trait.Level));
+		builder.AddHeader(title);
 		builder.AddLabel(description);
-		builder.AddLabel(string.Format(Loc.Get("probably_thief.ui.buff_source"), entry.Source));
+		builder.AddLabel(string.Format(Loc.Get("probably_thief.ui.buff_source"), EntrySource(entry)));
 		builder.AddButton(Loc.Get("probably_thief.ui.close"), delegate
 		{
 			builder.Handle.Close();

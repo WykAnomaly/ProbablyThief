@@ -326,6 +326,10 @@
           "weight": 2.0
         },
         {
+          "id": "module_programmer",
+          "weight": 4.0
+        },
+        {
           "id": "module_bay_expansion_kit",
           "weight": 2.0
         },
@@ -585,26 +589,34 @@
       "items": [
         {
           "id": "fridge",
-          "weight": 1.0
-        },
-        {
-          "id": "desequencer",
-          "weight": 1.0
-        },
-        {
-          "id": "security_alarm",
-          "weight": 1.0
-        },
-        {
-          "id": "powerblock",
           "weight": 2.0
         },
         {
+          "id": "desequencer",
+          "weight": 2.0
+        },
+        {
+          "id": "security_alarm",
+          "weight": 2.0
+        },
+        {
+          "id": "powerblock",
+          "weight": 4.0
+        },
+        {
           "id": "recharger",
-          "weight": 1.0
+          "weight": 2.0
         },
         {
           "id": "furnace",
+          "weight": 2.0
+        },
+        {
+          "id": "system_capped_neural_core",
+          "weight": 2.0
+        },
+        {
+          "id": "system_uncapped_neural_core",
           "weight": 1.0
         }
       ]

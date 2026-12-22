@@ -68,8 +68,8 @@
     },
     {
       "id": "probably_thief.table.machine.name",
-      "zh": "机器",
-      "en": "Machines"
+      "zh": "机器与模组",
+      "en": "Machines & Modules"
     },
     {
       "id": "probably_thief.location.upper_residence.name",
@@ -88,7 +88,7 @@
     },
     {
       "id": "probably_thief.location.upper_hospital.desc",
-      "zh": "上层区的总医院，下层区绝大多数这辈子都见不着里面的药品。",
+      "zh": "上层区的总医院，下层区绝大多数人这辈子都见不着里面的药品。",
       "en": "The Upper Level's main hospital. Most Lower Level residents will never see the medicine inside."
     },
     {

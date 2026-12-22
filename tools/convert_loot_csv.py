@@ -25,7 +25,7 @@ TABLE_META = {
     "后勤服务部物资箱": ("logistics_crate", "Logistics Service Crate", "后勤服务部物资箱"),
     "日用品": ("household", "Household Goods", "日用品"),
     "弹药": ("ammo", "Ammunition", "弹药"),
-    "机器": ("machine", "Machines", "机器"),
+    "机器": ("machine", "Machines & Modules", "机器与模组"),
 }
 
 LOCATION_META = {
@@ -121,6 +121,27 @@ def read_locations():
     return locations
 
 
+def preserve_existing_location_events(locations):
+    """CSV 目前不含事件配置；重生成地点时保留已有地点的事件链接。"""
+    path = os.path.join(OUT, "Locations.json")
+    if not os.path.exists(path):
+        return locations
+    try:
+        with open(path, encoding="utf-8") as f:
+            existing = json.load(f)
+    except Exception:
+        return locations
+    old_events = {}
+    for entry in existing.get("locations", []):
+        if isinstance(entry, dict) and entry.get("id"):
+            old_events[entry["id"]] = entry.get("events")
+    for location in locations:
+        events = old_events.get(location["id"])
+        if events:
+            location["events"] = events
+    return locations
+
+
 def read_groups(locations):
     groups = []
     for location in locations:
@@ -172,6 +193,7 @@ def main():
             entries.append({"id": name_key, "zh": zh, "en": en})
 
     locations = read_locations()
+    locations = preserve_existing_location_events(locations)
     groups = read_groups(locations)
 
     for location in locations:
@@ -194,11 +216,19 @@ def main():
     ])
 
     os.makedirs(OUT, exist_ok=True)
+    events_payload = {"version": 1, "events": [{"id": EVENT_ID, "nameKey": EVENT_KEY}]}
+    events_path = os.path.join(OUT, "Events.json")
+    if os.path.exists(events_path):
+        try:
+            with open(events_path, encoding="utf-8") as f:
+                events_payload = json.load(f)
+        except Exception:
+            pass
     payloads = [
         ("LootGroups.json", {"version": 1, "groups": groups}),
         ("LootTables.json", {"version": 1, "tables": tables}),
         ("Locations.json", {"version": 1, "locations": locations}),
-        ("Events.json", {"version": 1, "events": [{"id": EVENT_ID, "nameKey": EVENT_KEY}]}),
+        ("Events.json", events_payload),
     ]
     for name, payload in payloads:
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="") as f:
