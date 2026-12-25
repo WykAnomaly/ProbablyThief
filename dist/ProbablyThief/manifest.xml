@@ -6,7 +6,7 @@
   <ModVersion>0.7.4</ModVersion>
   <Description>深空友人帐的夜间外出扩展：拾荒特质与随行增益。</Description>
   <GameVersions>
-    <Version>1.0.1.5</Version>
+    <Version>1.0.2.2</Version>
   </GameVersions>
   <Prerequisites>
     <Mod>deep_space_friend_book</Mod>
